@@ -41,5 +41,8 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "typedoc": "^0.28.14",
     "typescript": "~5.5.4"
+  },
+  "overrides": {
+    "node-forge": "1.4.4"
   }
 }
